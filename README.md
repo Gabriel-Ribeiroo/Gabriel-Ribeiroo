@@ -2,7 +2,7 @@
 
 ## 👨🏻‍💻 Sobre mim 
 
-Eu sou um desenvolvedor full stack apaixonado por construir soluções modernas e bem estruturadas. Uso tecnologias como Java, Spring Boot, TypeScript, React, Next.js, Docker, PostgreSQL e outras. Sempre buscando evoluir dentro e fora dessas tecnologias.  
+Eu sou um desenvolvedor full stack apaixonado por construir soluções modernas e bem estruturadas. Uso tecnologias como C#, ASP.NET, TypeScript, React, Next.js, Docker, PostgreSQL e outras. Sempre buscando evoluir dentro e fora dessas tecnologias.  
 
 Aos 6 anos tive meu primeiro contato com o mundo dos computadores. À primeira vista, foi algo que me fascinou — e continua me encantando até hoje. Eu tinha em mente que queria trabalhar com algo relacionado à computação, mas ainda não tinha clareza sobre o quê, exatamente. Aos 15 me deparei com um curso de Python no Youtube, eu não fazia ideia do que era aquilo, porém a curiosidade falou mais alto. Assisti a algumas aulas e logo percebi que era exatamente aquilo que eu queria seguir: o mundo da programação. Desde então, busco aprender cada dia mais sobre esse universo maravilhoso. 
 
