@@ -20,7 +20,7 @@ Aos 6 anos tive meu primeiro contato com o mundo dos computadores. À primeira v
 
 ### ⚙️ Back-end e banco de dados: 
 
-![Java](https://img.shields.io/badge/Java-333333?style=flat&logo=coffeescript&logoColor=f89820)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-333333.svg?style=flat&logo=springboot&logoColor=6DB33F)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql)
 ![Docker](https://img.shields.io/badge/-Docker-333333?style=flat&logo=docker)
