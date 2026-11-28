@@ -20,7 +20,7 @@ Aos 6 anos tive meu primeiro contato com o mundo dos computadores. À primeira v
 
 ### ⚙️ Back-end e banco de dados: 
 
-![C#](https://img.shields.io/badge/C%-333333?style=flat&logo=dotnet&logoColor=512BD4)
+![C#](https://img.shields.io/badge/C%23-333333?style=flat&logo=dotnet&logoColor=512BD4)
 ![ASP.NET](https://img.shields.io/badge/ASP.NET-333333?style=flat&logo=dotnet&logoColor=512BD4)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql)
 ![Docker](https://img.shields.io/badge/-Docker-333333?style=flat&logo=docker)
